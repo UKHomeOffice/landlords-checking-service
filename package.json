@@ -34,11 +34,11 @@
     "hof": "~24.7.1",
     "accessible-autocomplete": "^3.0.2",
     "notifications-node-client": "^8.5.0",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.9"
   },
   "devDependencies": {
-    "@playwright/test": "1.63.0",
-    "@types/node": "^26.1.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^26.6.11",
     "chai": "^6.2.2",
     "dotenv": "^17.4.2",
     "eslint": "^8.57.0",
